@@ -12,6 +12,12 @@ const config: CapacitorConfig = {
     url: 'https://icarehis.proskin.vn',
     cleartext: false,
   },
+  ios: {
+    // WKWebView tự thêm khoảng trống phía trên cho status bar/notch — tránh
+    // header sticky của website bị che/đè lên đồng hồ, wifi, pin (xem báo lỗi
+    // UI: "Chi nhánh" đè lên "11:24" trên thanh trạng thái).
+    contentInset: 'automatic',
+  },
   android: {
     allowMixedContent: false,
   },
